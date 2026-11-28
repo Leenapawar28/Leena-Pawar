@@ -12,13 +12,13 @@
 .section.section h2 { font-size: clamp(38px, 4.1vw, 65px); letter-spacing: -.055em; line-height: 1.08; font-weight: 400; }
 .content h2 em { font-family: Georgia, serif; font-weight: 400; color: #c9a681; }
 .intro { font-size: clamp(18px, 1.6vw, 23px); line-height: 1.55; letter-spacing: -.025em; margin: 24px 0 14px; max-width: 600px; color: #e4dcd1; }
-.description { font-size: 15px; line-height: 1.8; color: #a99e90; margin: 0; max-width: 580px; }
+.description { font-size: 18px; line-height: 1.8; color: #a99e90; margin: 0; max-width: 580px; }
 .stats { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 20px; margin: 26px 0; padding: 22px 0; border-block: 1px solid #c3a17c30; }
 .stats>div { display: flex; flex-direction: column; justify-content: center; gap: 8px; }
 .stats dt { font-size: 32px; line-height: 1; letter-spacing: -.04em; }
 .stats dt span { color: #c9a681; font-size: 24px; }
 .stats>div:last-child dt { font-size: 22px; }
-.stats dd { margin: 0; font-size: 11px; color: #aa9b89; line-height: 1.5; }
+.stats dd { margin: 0; font-size: 18px; color: #aa9b89; line-height: 1.5; }
 .actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; font-size: 13px; }
 .primary { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; padding: 15px 22px; background: #d0b18d; color: #211a13; border-radius: 3px; transition: background .2s; }
 .primary:hover { background: #e3c6a5; }

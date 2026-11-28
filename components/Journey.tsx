@@ -10,8 +10,8 @@ import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 import { createGalleryTimeline, GALLERY_DURATION, galleryTime } from '@/lib/gallery-motion';
 import { createSkillsTimeline, resetSkillsState, SKILL_DURATION, SKILL_STEP } from '@/lib/skills-motion';
 
-const labels = ['About', 'Experience', 'Skills', 'Projects', 'Contact'];
-const ids = ['about', 'experience', 'skills', 'work', 'contact'];
+const labels = ['About', 'Experience', 'Skills', 'Projects'];
+const ids = ['about', 'experience', 'skills', 'work'];
 const STEP = 7;
 const HOLD = 2.8;
 

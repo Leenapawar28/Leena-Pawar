@@ -11,17 +11,17 @@ export default function About() {
         <figcaption><span>Leena Pawar</span><span>Mumbai, India ↗</span></figcaption>
       </figure>
       <div className={styles.content}>
-        <p className={styles.kicker}><span /> Developer. Thinker. Problem solver.</p>
+        <p className={styles.kicker}><span /> React & Next.js Developer</p>
         <h2 id="about-title">A thoughtful eye.<br />A builder’s <em>mind.</em></h2>
-        <p className={styles.intro}>Hi, I’m Leena — a full stack developer who cares as much about how a website feels as how it works.</p>
-        <p className={styles.description}>I turn ideas into responsive, intuitive web experiences. With a frontend focus and experience across the full stack, I bring the interface, APIs, performance and deployment together — right down to the final detail.</p>
+        <p className={styles.intro}>Hi, I’m Leena, a Mumbai-based developer with 4+ years of experience building responsive websites and web applications.</p>
+        <p className={styles.description}>I rebuilt Websites with React and Gatsby so the content team could keep publishing through WordPress. At Wockhardt, I managed the website from development through deployment and handled issues in production.</p>
         <dl className={styles.stats}>
-          <div><dt>4<span>+</span></dt><dd>Years of experience</dd></div>
-          <div><dt>15<span>+</span></dt><dd>Projects delivered</dd></div>
+          <div><dt>4+</dt><dd>Years of experience</dd></div>
+          <div><dt>15+</dt><dd>Projects delivered</dd></div>
           <div><dt>End to end</dt><dd>From idea to launch</dd></div>
         </dl>
         <div className={styles.actions}>
-          <a href="/leena-pawar-cv.pdf" download className={styles.primary}>Download my CV <span aria-hidden="true">↓</span></a>
+          <a href="/Leena_Pawar_Full_Stack_Resume.pdf" download className={styles.primary}>Download my CV <span aria-hidden="true">↓</span></a>
           <a href="#contact" className={styles.secondary}>Let’s work together <span aria-hidden="true">↗</span></a>
         </div>
       </div>
